@@ -1,6 +1,8 @@
 Systems : 
 
-* > people [] -> class of people and all their functions are 
-* > disease main [people , disease creator, visualise data] -> simulation takes place 
-* > disease creator [] -> generates the data for a disease 
-* > visualise data [] -> generates a graph of the simulation 
+* People [] -> class of people and all their functions are 
+* City [constants, people, City connections] -> class of city which contains people
+* City connections [] -> weighted graph
+* Disease main [City , Constants, Visualise data] -> simulation takes place 
+* Constants [] -> generates the data for a disease 
+* Visualise data [] -> generates a graph of the simulation 
