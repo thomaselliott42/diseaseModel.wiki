@@ -3,6 +3,7 @@ This file contains the structure of people and their attributes which is used in
 Depending on the type of disease we can have immunity be constant or slowly decay over time 
 
 Variables;
+A list of variables ,that are contained within person.py, this contains the name of the variable for reference and its initial value , as well as some further dialogue about how a variable is used if required.
 
 > strings:
 > * First name -> A string which is randomly generated using an imported module : names , names.get_first_name()
@@ -12,8 +13,9 @@ Variables;
 > * blood type -> string which is randomly decided out of the available blood types , ['A','B','O']
 
 > Integers:
-> * age -> integer between 1 and 100
+> * age -> Integer between 1 and 100
 > * daysWithoutGettingInfected -> 0
+> * daysTravelled -> 0 
 
 > floating point numbers:
 > * overall health
