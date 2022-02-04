@@ -5,22 +5,22 @@ Depending on the type of disease we can have immunity be constant or slowly deca
 ## Variables;
 A list of variables ,that are contained within person.py, this contains the name of the variable for reference and its initial value , as well as some further dialogue about how a variable is used if required.
 
-### strings:
+### Strings:
 > * First name -> A string which is randomly generated using an imported module : names , names.get_first_name()
 > * Last name -> A string which is randomly generated using an imported module : names , names.get_last_name()
 > * birth place -> string which is decided based on the city which is currently being populated, if a person moves to a different city this 
 >                  tag will change to the city they have just entered 
 > * blood type -> string which is randomly decided out of the available blood types , ['A','B','O']
 
-### > Integers:
+### Integers:
 > * age -> Integer between 1 and 100
 > * daysWithoutGettingInfected -> 0
 > * daysTravelled -> 0 
 
-### > floating point numbers:
+### Floating point numbers:
 > * overall health
 
-### > booleans (true or false):
+### Booleans (true or false):
 > * alive 
 > * socialness
 > * has had infection 
@@ -37,7 +37,6 @@ A list of variables ,that are contained within person.py, this contains the name
 * chanceOfDying
 * chanceOfMoving
 * newDay
-
 
 displayInformation:
 This function displays all of the data about an object of the person class
