@@ -63,6 +63,13 @@ A list of variables ,that are contained within person.py, this contains the name
 > * incubationDays : 0 -> +1
 > * daysWithoutGettingInfected : 0 -> 0
 
+### getImmunity:
+> Called once someone has gotten rid of the disease, and based on different variables will increase or decrease the percentage of immunity
+> Changes the value of these variable;
+> * immunityAmmount 
+> * isInfected : True -> False
+> * daysWithoutGettingInfected : 0 -> +1
+
 # Events
 
 Lockdown 
