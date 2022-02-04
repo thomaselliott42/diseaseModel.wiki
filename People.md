@@ -1,4 +1,4 @@
-depending on the type of virus we can have immunity be full or slowly decay over time 
+Depending on the type of disease we can have immunity be constant or slowly decay over time 
 
 init vars:
 
