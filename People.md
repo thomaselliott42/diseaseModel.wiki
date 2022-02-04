@@ -5,14 +5,15 @@ Depending on the type of disease we can have immunity be constant or slowly deca
 Variables;
 
 > strings:
-> * First name 
-> * Last name 
-> * birth place
-> * blood type 
+> * First name -> A string which is randomly generated using an imported module : names , names.get_first_name()
+> * Last name -> A string which is randomly generated using an imported module : names , names.get_last_name()
+> * birth place -> string which is decided based on the city which is currently being populated, if a person moves to a different city this 
+>                  tag will change to the city they have just entered 
+> * blood type -> string which is randomly decided out of the available blood types , ['A','B','O']
 
-> integers:
-> * age 
-> * days without getting infected 
+> Integers:
+> * age -> integer between 1 and 100
+> * daysWithoutGettingInfected -> 0
 
 > floating point numbers:
 > * overall health
