@@ -1,6 +1,8 @@
+This file contains the structure of people and their attributes which is used in order to make populations and spread the disease.
+
 Depending on the type of disease we can have immunity be constant or slowly decay over time 
 
-init vars:
+Variables;
 
 > strings:
 > * First name 
@@ -24,4 +26,7 @@ init vars:
 > * contagious
 > * immunity
 > * first infected 
+
+Functions ;
+
 
