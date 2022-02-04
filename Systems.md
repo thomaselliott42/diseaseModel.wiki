@@ -66,7 +66,7 @@ A list of variables ,that are contained within person.py, this contains the name
 ### getImmunity:
 > Called once someone has gotten rid of the disease, and based on different variables will increase or decrease the percentage of immunity
 > Changes the value of these variable;
-> * immunityAmmount 
+> * [immunityAmmount](https://github.com/obliviousmonkey1/diseaseModel/wiki/Formulas#immunity-chancecurrent-formula) 
 > * isInfected : True -> False
 > * daysWithoutGettingInfected : 0 -> +1
 
