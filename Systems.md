@@ -33,7 +33,7 @@ A list of variables ,that are contained within person.py, this contains the name
 > * immunityAmount -> 0 or -1, if set to -1 at the start when a person recovers from the disease they will be immune forever and it will not  > get weaker over time 
 
 ### Floating point numbers:
-> * [overallHealthiness](https://github.com/obliviousmonkey1/diseaseModel/wiki/Formulas)
+> * [overallHealthiness](https://github.com/obliviousmonkey1/diseaseModel/wiki/Formulas#general-healthinesscurrent-formula)
 > * extrovert -> A float between 0 and 1, that determines how socially interactive a person is 
 
 ### Booleans (true or false):
