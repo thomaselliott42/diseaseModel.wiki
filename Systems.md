@@ -72,5 +72,5 @@ A list of variables ,that are contained within person.py, this contains the name
 
 # Events
 
-Lockdown 
-Mutations -> randomly selected variables from the constants, get re-rolled 
+* Lockdown 
+* Mutations -> randomly selected variables from the constants, get re-rolled 
