@@ -1,4 +1,4 @@
-## Systems : 
+# Systems 
 
 * [People](https://github.com/obliviousmonkey1/diseaseModel/wiki/Systems#people) [] -> class of people and all their functions are 
 * City [constants, People] -> class of city which contains people
