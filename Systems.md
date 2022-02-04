@@ -58,7 +58,7 @@ A list of variables ,that are contained within person.py, this contains the name
 
 ### getInfected:
 > Changes the value of variables;
-> * isInfected, False -> True 
-> * isIncubating, False -> True  
-> * incubationDays, 0 -> +1
-> * daysWithoutGettingInfected, 0 -> 0
+> * isInfected : False -> True 
+> * isIncubating : False -> True  
+> * incubationDays : 0 -> +1
+> * daysWithoutGettingInfected : 0 -> 0
