@@ -1,4 +1,4 @@
-Systems : 
+## Systems : 
 
 * [People](https://github.com/obliviousmonkey1/diseaseModel/wiki/Systems#people) [] -> class of people and all their functions are 
 * City [constants, People] -> class of city which contains people
@@ -9,31 +9,34 @@ Systems :
 
 # People 
 
-This file contains the structure of people and their attributes which is used in order to make populations and spread the disease.
+This file contains the structure of people and their attributes which is used to simulates a person.
 
-Depending on the type of disease we can have immunity be constant or slowly decay over time 
+Depending on the type of disease immunity be constant or slowly decay over time 
 
 ## Variables;
 A list of variables ,that are contained within person.py, this contains the name of the variable for reference and its initial value , as well as some further dialogue about how a variable is used if required.
 
 ### Strings:
-> * First name -> A string which is randomly generated using an imported module : names , names.get_first_name()
-> * Last name -> A string which is randomly generated using an imported module : names , names.get_last_name()
-> * birth place -> string which is decided based on the city which is currently being populated, if a person moves to a different city this 
->                  tag will change to the city they have just entered 
-> * blood type -> string which is randomly decided out of the available blood types , ['A','B','O']
+> * firstName -> A string which is randomly generated using an imported module : names , names.get_first_name()
+> * lastName -> A string which is randomly generated using an imported module : names , names.get_last_name()
+> * birthPlace -> A string which is decided based on the city which is currently being populated, if a person moves to a different city this 
+>                  tag will change to the city they have just entered
+> * bloodType -> A string which is randomly decided out of the available blood types , ['A','B','O']
 
 ### Integers:
-> * age -> Integer between 1 and 100
+> * age -> A integer between 1 and 100
 > * daysWithoutGettingInfected -> 0
 > * daysTravelled -> 0 , Keeps track of days travelled to make sure that they get to city x in the number of days that it takes
+> * incubationDays -> 0
+> * contagiousDays -> 0 
+> * immunityAmount -> 0 or -1, if set to -1 at the start when a person recovers from the disease they will be immune forever and it will not  > get weaker over time 
 
 ### Floating point numbers:
 > * [overallHealthiness](https://github.com/obliviousmonkey1/diseaseModel/wiki/Formulas)
+> * extrovert -> A float between 0 and 1, that determines how socially interactive a person is 
 
 ### Booleans (true or false):
-> * alive 
-> * socialness
+> * alive -> True 
 > * has had infection 
 > * infected 
 > * incubating 
