@@ -57,7 +57,7 @@ A list of variables ,that are contained within person.py, this contains the name
 > * This function displays all of the data about an object of the person class
 
 ### getInfected:
-> * Sets an object of the person class's:
+> Changes the value of variables;
 > * isInfected -> True 
 > * isIncubating -> True  
 > * incubationDays -> +1
