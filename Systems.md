@@ -53,12 +53,12 @@ A list of variables ,that are contained within person.py, this contains the name
 * chanceOfMoving
 * newDay
 
-displayInformation:
-This function displays all of the data about an object of the person class
+### displayInformation:
+* This function displays all of the data about an object of the person class
 
-getInfected:
-Sets an object of the person class's:
-isInfected -> True 
-isIncubating -> True  
-incubationDays -> +1
-daysWithoutGettingInfected -> 0
+### getInfected:
+* Sets an object of the person class's:
+* isInfected -> True 
+* isIncubating -> True  
+* incubationDays -> +1
+* daysWithoutGettingInfected -> 0
