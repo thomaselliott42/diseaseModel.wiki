@@ -6,6 +6,7 @@
 * Disease main [City , Constants, Visualise data] -> simulation takes place 
 * Constants [] -> generates the data for a disease 
 * Visualise data [] -> generates a graph of the simulation 
+* Events [Constants] -> generates random events based on constants that can effect a person, city or have a worldwide effect 
 
 # People 
 
@@ -27,8 +28,8 @@ A list of variables ,that are contained within person.py, this contains the name
 > * age -> A integer between 1 and 100
 > * daysWithoutGettingInfected -> 0
 > * daysTravelled -> 0 , Keeps track of days travelled to make sure that they get to city x in the number of days that it takes
-> * incubationDays -> 0
-> * contagiousDays -> 0 
+> * incubationDays -> 0 , Keeps track of the number of days that a person has been in the incubation stage 
+> * contagiousDays -> 0  , Keeps track of the number of days that a person has been in the contagious stage 
 > * immunityAmount -> 0 or -1, if set to -1 at the start when a person recovers from the disease they will be immune forever and it will not  > get weaker over time 
 
 ### Floating point numbers:
@@ -37,12 +38,12 @@ A list of variables ,that are contained within person.py, this contains the name
 
 ### Booleans (true or false):
 > * alive -> True 
-> * has had infection 
-> * infected 
-> * incubating 
-> * contagious
-> * immunity
-> * first infected 
+> * hasHadDisease -> False
+> * infected -> False
+> * incubating -> False
+> * contagious -> False
+> * immunity -> False
+> * firstInfected -> False
 
 ## Functions ;
 * displayInformation
