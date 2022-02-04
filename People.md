@@ -27,11 +27,14 @@ Variables;
 > * immunity
 > * first infected 
 
-Functions ;
+### Functions ;
+* displayInformation
+* getInfected
+* getImmunity
+* chanceOfDying
+* chanceOfMoving
+* newDay
 
-Display information
-Get infected
-Get immunity 
-chance of dying 
-new day 
+
+ 
 
