@@ -5,7 +5,7 @@ Depending on the type of disease we can have immunity be constant or slowly deca
 ## Variables;
 A list of variables ,that are contained within person.py, this contains the name of the variable for reference and its initial value , as well as some further dialogue about how a variable is used if required.
 
-### > strings:
+### strings:
 > * First name -> A string which is randomly generated using an imported module : names , names.get_first_name()
 > * Last name -> A string which is randomly generated using an imported module : names , names.get_last_name()
 > * birth place -> string which is decided based on the city which is currently being populated, if a person moves to a different city this 
