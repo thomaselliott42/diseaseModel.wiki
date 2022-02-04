@@ -7,7 +7,7 @@ Systems :
 * Constants [] -> generates the data for a disease 
 * Visualise data [] -> generates a graph of the simulation 
 
-# Person
+# People 
 
 This file contains the structure of people and their attributes which is used in order to make populations and spread the disease.
 
@@ -26,7 +26,7 @@ A list of variables ,that are contained within person.py, this contains the name
 ### Integers:
 > * age -> Integer between 1 and 100
 > * daysWithoutGettingInfected -> 0
-> * daysTravelled -> 0 
+> * daysTravelled -> 0 , Keeps track of days travelled to make sure that they get to city x in the number of days that it takes
 
 ### Floating point numbers:
 > * overall health
