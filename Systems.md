@@ -29,7 +29,7 @@ A list of variables ,that are contained within person.py, this contains the name
 > * daysTravelled -> 0 , Keeps track of days travelled to make sure that they get to city x in the number of days that it takes
 
 ### Floating point numbers:
-> * overall health
+> * [overallHealthiness](https://github.com/obliviousmonkey1/diseaseModel/wiki/Formulas)
 
 ### Booleans (true or false):
 > * alive 
