@@ -62,3 +62,8 @@ A list of variables ,that are contained within person.py, this contains the name
 > * isIncubating : False -> True  
 > * incubationDays : 0 -> +1
 > * daysWithoutGettingInfected : 0 -> 0
+
+# Events
+
+Lockdown 
+Mutations -> randomly selected variables from the constants, get re-rolled 
