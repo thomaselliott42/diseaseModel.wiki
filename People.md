@@ -29,4 +29,9 @@ Variables;
 
 Functions ;
 
+Display information
+Get infected
+Get immunity 
+chance of dying 
+new day 
 
