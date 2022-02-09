@@ -8,4 +8,5 @@ Used within the people class
 
 formula 
 
+## Death chance[current formula];
 
